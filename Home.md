@@ -15,6 +15,8 @@ The application has the following features:
 
 ### Main Menu 
 This first main menu should be able to call (empty versions of) each of the methods above, and display the options in the console.
+
+Initial Menu Screenshot:
 ![Initial Menu Screenshot](https://github.com/apinayanxyz/Java-Apps/blob/main/images/image.png)
 
 #### Black Box Tests on Menu Choice
