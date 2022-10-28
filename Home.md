@@ -17,7 +17,7 @@ The application has the following features:
 This first main menu should be able to call (empty versions of) each of the methods above, and display the options in the console.
 ![Initial Menu Screenshot](https://github.com/apinayanxyz/Java-Apps/blob/main/images/image.png)
 
-### Black Box Tests on Menu Choice
+#### Black Box Tests on Menu Choice
 
 This test will be used to check if the choice given by the user will result in the correct output. Values from 1 to 5 should result in their specific methods being called while values below 1, above 5 and non-integer values should result in an error message.
 
