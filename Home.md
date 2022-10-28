@@ -1,5 +1,4 @@
-Welcome to the Java-Apps wiki!
-# CW1 Assessment: Testing by Student Name
+# CW1 Assessment
 
 ## Introduction
 This program will emulate the main feature of a music streaming service, allowing the user to store a list of songs. The list will contain the song's name, it's artist and its current number of plays.
@@ -16,7 +15,7 @@ The application has the following features:
 
 ### Main Menu 
 This first main menu should be able to call (empty versions of) each of the methods above, and display the options in the console.
-![Menu Screenshot]()
+![Initial Menu Screenshot](https://github.com/apinayanxyz/Java-Apps/blob/main/images/image.png)
 
 ### Black Box Tests on Menu Choice
 
@@ -24,14 +23,14 @@ This test will be used to check if the choice given by the user will result in t
 
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Menu Choice | choice = 1 | Add Song Called | Add Song called | ok, |
-| Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok |
-| Menu Choice | choice = 3 | Print All Song Called | Print All called | ok |
-| Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok |
-| Menu Choice | choice = 5 | Quit App | Quit App | ok |
-| Menu Choice | choice = 0 | Error Message | Error Message | and try again |
-| Menu Choice | choice = 6 | Error Message | Error Message | and try again |
-| Menu Choice | choice = "one" | Error Message | Error Message | and try again |
+| Menu Choice | choice = 1 | Method Add Song Called | Method Add Song called | intended |
+| Menu Choice | choice = 2 | Method Delete Song Called | Method Delete Song called | intended |
+| Menu Choice | choice = 3 | Method Print All Song Called | Method Print All called | intended |
+| Menu Choice | choice = 4 | Method Print Over Plays Called | Method Print Over Plays called | intended |
+| Menu Choice | choice = 5 | Method Quit App Called | Method Quit App called | intended |
+| Menu Choice | choice = 0 | Error Message | Error Message | Menu called again |
+| Menu Choice | choice = 6 | Error Message | Error Message | Menu called again |
+| Menu Choice | choice = "one" | Error Message | Error Message | Menu called again |
 
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
