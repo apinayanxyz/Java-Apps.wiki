@@ -32,7 +32,7 @@ This test will be used to check if the choice given by the user will result in t
 | Menu Choice | choice = 3 | Method Print All Song Called | Method Print All called | intended |
 | Menu Choice | choice = 4 | Method Print Over Plays Called | Method Print Over Plays called | intended |
 | Menu Choice | choice = 5 | Method Print By year Called | Method By year called | intended |
-| Menu Choice | choice = 6 | Method Top100 Called | Method Top100 called | intended |
+| Menu Choice | choice = 6 | Method Top10 Called | Method Top10 called | intended |
 | Menu Choice | choice = 7 | Method Quit App Called | Method Quit App called | intended |
 | Menu Choice | choice = 0 | Error Message | Error Message | Menu called again |
 | Menu Choice | choice = 8 | Error Message | Error Message | Menu called again |
