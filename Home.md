@@ -13,13 +13,13 @@ The application has the following features:
 
 ## Testing
 
-###Screenshot of feature
+### Screenshot of feature
 
 #### Main Menu
 
 ![Initial Menu Screenshot](https://github.com/apinayanxyz/Java-Apps/blob/main/images/image.png)
 
-###Black Box Tests
+### Black Box Tests
 
 #### Black Box Tests on Menu Choice
 
