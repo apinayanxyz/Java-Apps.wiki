@@ -4,12 +4,17 @@
 This program will emulate the main feature of a music streaming service, allowing the user to store a list of songs. The list will contain the song's name, it's artist and its current number of plays.
   
 ## Main Features
-The application has the following features:
+The application has the following main features:
 1. Add a new song to the list of songs
 2. Remove a new song from the list of songs
 3. Print a list of all the songs stored
 4. Print a list of songs over a given number of plays
 5. Allow the user to close the application
+
+## Additional Features
+Additional features have been added to help the program emulate the features of most music streaming services more accurately.
+1. Print songs that were released in a certain year
+2. Print the top 10 songs by their number of plays
 
 ## Testing
 
