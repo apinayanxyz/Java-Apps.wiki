@@ -23,7 +23,7 @@ The application has the following features:
 
 #### Black Box Tests on Menu Choice
 
-This test will be used to check if the choice given by the user will result in the correct output. Values from 1 to 5 should result in their specific methods being called while values below 1, above 5 and non-integer values should result in an error message.
+This test will be used to check if the choice given by the user will result in the correct output. Values from 1 to 7 should result in their specific methods being called while values below 1, above 8 and non-integer values should result in an error message.
 
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
@@ -31,9 +31,11 @@ This test will be used to check if the choice given by the user will result in t
 | Menu Choice | choice = 2 | Method Delete Song Called | Method Delete Song called | intended |
 | Menu Choice | choice = 3 | Method Print All Song Called | Method Print All called | intended |
 | Menu Choice | choice = 4 | Method Print Over Plays Called | Method Print Over Plays called | intended |
-| Menu Choice | choice = 5 | Method Quit App Called | Method Quit App called | intended |
+| Menu Choice | choice = 5 | Method Print By year Called | Method By year called | intended |
+| Menu Choice | choice = 6 | Method Top100 Called | Method Top100 called | intended |
+| Menu Choice | choice = 7 | Method Quit App Called | Method Quit App called | intended |
 | Menu Choice | choice = 0 | Error Message | Error Message | Menu called again |
-| Menu Choice | choice = 6 | Error Message | Error Message | Menu called again |
+| Menu Choice | choice = 8 | Error Message | Error Message | Menu called again |
 | Menu Choice | choice = "one" | Error Message | Error Message | Menu called again |
 
 ### Black Box Tests on Add Song
