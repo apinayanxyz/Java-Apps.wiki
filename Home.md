@@ -13,7 +13,7 @@ The application has the following features:
 
 ## Testing
 
-### Screenshot of feature
+### Screenshot of features
 
 #### Main Menu
 
