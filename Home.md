@@ -38,13 +38,15 @@ Additional features have been added to help the program emulate the features of 
 
 #### Printing songs over a certain number of plays
 
-! [Screenshot 2022-11-07 12.25.09 PM.png](https://github.com/apinayanxyz/Java-Apps/blob/main/images/Screenshot%202022-11-07%2012.25.09%20PM.png)
+![Screenshot 2022-11-07 12.25.09 PM.png](https://github.com/apinayanxyz/Java-Apps/blob/main/images/Screenshot%202022-11-07%2012.25.09%20PM.png)
 
 #### Printing songs from a specified year
 
-! [Screenshot 2022-11-07 12.31.31 PM.png](https://github.com/apinayanxyz/Java-Apps/blob/main/images/Screenshot%202022-11-07%2012.31.31%20PM.png)
+![Screenshot 2022-11-07 12.31.31 PM.png](https://github.com/apinayanxyz/Java-Apps/blob/main/images/Screenshot%202022-11-07%2012.31.31%20PM.png)
 
 #### Printing the top 10 songs
+
+![Screenshot 2022-11-07 12.39.18 PM.png](https://github.com/apinayanxyz/Java-Apps/blob/main/images/Screenshot%202022-11-07%2012.39.18%20PM.png)
 
 ### Black Box Tests
 #### Data used for tests
