@@ -26,7 +26,7 @@ Additional features have been added to help the program emulate the features of 
 
 #### Adding Songs
 
-! [Add Screenshot]((https://github.com/apinayanxyz/Java-Apps/blob/main/images/Screenshot%202022-11-07%2012.32.41%20AM.png)
+![Add Screenshot](https://github.com/apinayanxyz/Java-Apps/blob/main/images/Screenshot%202022-11-07%2012.32.41%20AM.png)
 
 #### Removing Songs
 
