@@ -24,6 +24,18 @@ Additional features have been added to help the program emulate the features of 
 
 ![Initial Menu Screenshot](https://github.com/apinayanxyz/Java-Apps/blob/main/images/image.png)
 
+#### Adding Songs
+
+#### Removing Songs
+
+#### Printing all songs
+
+#### Printing songs over a certain number of plays
+
+#### Printing songs from a specified year
+
+#### Printing the top 10 songs
+
 ### Black Box Tests
 
 #### Black Box Tests on Menu Choice
