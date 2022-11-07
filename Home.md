@@ -26,13 +26,21 @@ Additional features have been added to help the program emulate the features of 
 
 #### Adding Songs
 
+![Add Screenshot]((https://github.com/apinayanxyz/Java-Apps/blob/main/images/Screenshot%202022-11-07%2012.32.41%20AM.png)
+
 #### Removing Songs
 
 #### Printing all songs
 
+![Screenshot 2022-11-07 1.06.25 AM.png](https://github.com/apinayanxyz/Java-Apps/blob/main/images/Screenshot%202022-11-07%201.06.25%20AM.png)
+
 #### Printing songs over a certain number of plays
 
+![Screenshot 2022-11-07 1.09.37 AM.png](https://github.com/apinayanxyz/Java-Apps/blob/main/images/Screenshot%202022-11-07%201.09.37%20AM.png)
+
 #### Printing songs from a specified year
+
+!
 
 #### Printing the top 10 songs
 
@@ -56,23 +64,62 @@ This test will be used to check if the choice given by the user will result in t
 | Menu Choice | choice = "one" | Error Message | Error Message | Menu called again |
 
 ### Black Box Tests on Add Song
+This test will be used to check if the provided input is of the right data type and if the user is happy with their result. The seconds provided should also not be over 59.
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
+| Play Input Choice | choice = 10000 | Moves on | Moves on | ok |
+| Play Input Choice | choice = "Letters" | Error message | Error message | and repeats input |
+| Year Input Choice | choice = 1200 | Moves on | Moves on | ok |
+| Year Input Choice | choice = "Letters" | Error message | Error message | and repeats input |
+| Minute Input Choice | choice = 4 | Moves on | Moves on | ok |
+| Minute Input Choice | choice = "Letters" | Error message | Error message | and repeats input |
+| Second Input Choice | choice = 50 | Moves on | Moves on | ok |
+| Second Input Choice | choice = "Letters" | Error message | Error message | and repeats input |
+| Second Input Choice | choice = 70 | Repeat input | Repeat input | ok |
+| If sure Choice | choice="yes" | Song added to list | Song added to list | ok |
+| If sure Choice | choice="no" | Song not added to list | Song not  added to list | repeats add |
+| If sure Choice | choice="random" | Song not added to list | Song not  added to list | repeats add and error message |
+| End of method | Automatic | Method startMenu called | Method startMenu called | ok |
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
+| Beginning of method | arraylist length>0 | moves on | moves on | ok |
+| Beginning of method | arraylist length=0 | error message | error message | menu called again |
+| Name input choice | choice="Existing song" | Song removed | Song removed | ok |
+| Name input choice | choice="Non-Existing song" | Error message | Error message | ok |
+| End of method | Automatic | Method startMenu called | Method startMenu called | ok |
 
 ### Black Box Tests on Print Songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
+| Start of method | Automatic | Prints all songs | Prints all songs | ok |
+| End of method | Automatic | Method startMenu called | Method startMenu called | ok |
+
+### Black Box Tests on Print Songs Over a number of plays
+| Test  | Data  | Expected Result | Actual Result | Comment |
+|-------|-------|-----------------|---------------|---------|
+| Play Input Choice | choice = 200 | Moves on | Moves on | ok |
+| Play Input Choice | choice = "Number" | Error message | Error message | and repeats input |
+| End of method | Automatic | Method startMenu called | Method startMenu called | ok |
+
+### Black Box Tests on Print Songs from a year
+| Test  | Data  | Expected Result | Actual Result | Comment |
+|-------|-------|-----------------|---------------|---------|
+| Year Input Choice | choice = 2010 | Moves on | Moves on | ok |
+| Year Input Choice | choice = "Year" | Error message | Error message | and repeats input |
+| End of method | Automatic | Method startMenu called | Method startMenu called | ok |
+
+### Black Box Tests on Print Top 10 Songs
+| Test  | Data  | Expected Result | Actual Result | Comment |
+|-------|-------|-----------------|---------------|---------|
+| Length check | Length =<10 | Prints all songs in order | Prints all songs in order | ok |
+| Length check | Length >10 | Prints top 10 | Prints top 10 | ok |
+| End of method | Automatic | Method startMenu called | Method startMenu called | ok |
 
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
 
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
-
+1. File Reader could be used
+2. Print methods can all be put into 1 print method library that then shows the specific prints
+3. If list was empty, print functions could be produce errors instead
